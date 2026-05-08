@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B6F324FD2FAE50830081F0C5 /* SRCore in Frameworks */ = {isa = PBXBuildFile; productRef = B6F324FC2FAE50830081F0C5 /* SRCore */; };
+		B6F325002FAE50900081F0C5 /* SRLLM in Frameworks */ = {isa = PBXBuildFile; productRef = B6F324FF2FAE50900081F0C5 /* SRLLM */; };
+		B6F325032FAE509A0081F0C5 /* SRUI in Frameworks */ = {isa = PBXBuildFile; productRef = B6F325022FAE509A0081F0C5 /* SRUI */; };
+		B6F325062FAE517C0081F0C5 /* SRFile in Frameworks */ = {isa = PBXBuildFile; productRef = B6F325052FAE517C0081F0C5 /* SRFile */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B68318432FA7D19300A88560 /* SwiftReview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftReview.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +30,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B6F324FD2FAE50830081F0C5 /* SRCore in Frameworks */,
+				B6F325032FAE509A0081F0C5 /* SRUI in Frameworks */,
+				B6F325002FAE50900081F0C5 /* SRLLM in Frameworks */,
+				B6F325062FAE517C0081F0C5 /* SRFile in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +76,10 @@
 			);
 			name = SwiftReview;
 			packageProductDependencies = (
+				B6F324FC2FAE50830081F0C5 /* SRCore */,
+				B6F324FF2FAE50900081F0C5 /* SRLLM */,
+				B6F325022FAE509A0081F0C5 /* SRUI */,
+				B6F325052FAE517C0081F0C5 /* SRFile */,
 			);
 			productName = SwiftReview;
 			productReference = B68318432FA7D19300A88560 /* SwiftReview.app */;
@@ -94,6 +109,12 @@
 			);
 			mainGroup = B683183A2FA7D19300A88560;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B6F324FB2FAE50830081F0C5 /* XCLocalSwiftPackageReference "../SRCore" */,
+				B6F324FE2FAE50900081F0C5 /* XCLocalSwiftPackageReference "../SRLLM" */,
+				B6F325012FAE509A0081F0C5 /* XCLocalSwiftPackageReference "../SRUI" */,
+				B6F325042FAE517C0081F0C5 /* XCLocalSwiftPackageReference "../SRFile" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B68318442FA7D19300A88560 /* Products */;
 			projectDirPath = "";
@@ -264,6 +285,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = me.gregoriusyuristama.SwiftReview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -296,6 +318,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = me.gregoriusyuristama.SwiftReview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -331,6 +354,44 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B6F324FB2FAE50830081F0C5 /* XCLocalSwiftPackageReference "../SRCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SRCore;
+		};
+		B6F324FE2FAE50900081F0C5 /* XCLocalSwiftPackageReference "../SRLLM" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SRLLM;
+		};
+		B6F325012FAE509A0081F0C5 /* XCLocalSwiftPackageReference "../SRUI" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SRUI;
+		};
+		B6F325042FAE517C0081F0C5 /* XCLocalSwiftPackageReference "../SRFile" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../SRFile;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B6F324FC2FAE50830081F0C5 /* SRCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SRCore;
+		};
+		B6F324FF2FAE50900081F0C5 /* SRLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SRLLM;
+		};
+		B6F325022FAE509A0081F0C5 /* SRUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SRUI;
+		};
+		B6F325052FAE517C0081F0C5 /* SRFile */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SRFile;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B683183B2FA7D19300A88560 /* Project object */;
 }
